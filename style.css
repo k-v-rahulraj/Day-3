@@ -1,0 +1,53 @@
+body{
+
+    font-family: Arial;
+    background-image: url("doimage.png");
+    text-align: center;
+   background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+input{
+    padding:10px;
+    width:200px;
+}
+
+button{
+    padding:10px 20px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    background:white;
+    width:250px;
+    margin:10px auto;
+    padding:10px;
+    border-radius:5px;
+}
+
+a{
+    text-decoration:none;
+    color:blue;
+    margin:10px;
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
